@@ -1,0 +1,15 @@
+{
+  "versionCode": 3,
+  "versionName": "1.1.1",
+  "mandatory": false,
+  "apkUrl": "https://cdn.jsdelivr.net/gh/LeoLuoCV/lilt-releases@main/Lilt.apk",
+  "sha256": "573d1b0b67182f0b4d15d769feb6affeb09d2870ddbd7d2ebde24be9d23ef36e",
+  "sizeBytes": 6931738,
+  "changelog": [
+    "新增应用内检查更新：启动时自动检查，也可在“我的 → 检查更新”手动检查",
+    "新增更新包下载进度、SHA-256 校验与系统安装引导",
+    "改用固定发布签名，后续版本可直接覆盖升级并保留文章、生词与学习记录",
+    "适配小米 / 澎湃 OS 的“安装未知应用”权限引导"
+  ],
+  "publishedAt": "2026-12-22"
+}
