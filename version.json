@@ -1,15 +1,15 @@
 {
-  "versionCode": 3,
-  "versionName": "1.1.1",
+  "versionCode": 4,
+  "versionName": "1.2.0",
   "mandatory": false,
   "apkUrl": "https://cdn.jsdelivr.net/gh/LeoLuoCV/lilt-releases@main/Lilt.apk",
-  "sha256": "f04989b1e21102b9e5f1e3085ccc77739fa9d304ece911192851c32c917a3968",
-  "sizeBytes": 6931783,
+  "sha256": "da7b8d0edecebf9b8c08df9bf27a4902d2218f1cc79d4cc736d15233e6b0ed2c",
+  "sizeBytes": 7010874,
   "changelog": [
-    "新增应用内检查更新：启动时自动检查，也可在“我的 → 检查更新”手动检查",
-    "新增更新包下载进度、SHA-256 校验与系统安装引导",
-    "改用固定发布签名，后续版本可直接覆盖升级并保留文章、生词与学习记录",
-    "适配小米 / 澎湃 OS 的“安装未知应用”权限引导"
+    "新增「推荐」主页：科技 / 生活 / 美食 / 旅行 / 心理 / 自然 / 名著 7 个兴趣方向",
+    "新增 168 篇紧跟时事的原创分级短文（2026 年 11–12 月，标注日期与来源），4 档难度",
+    "新增「名著」方向：公版文学分级改写与节选，每篇标注出处",
+    "每天可选 5 / 7 / 10 篇，自动按日期换新；点开即加入书架，支持朗读、点词与跟读"
   ],
-  "publishedAt": "2026-12-22"
+  "publishedAt": "2026-12-23"
 }
