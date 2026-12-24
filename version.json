@@ -1,15 +1,16 @@
 {
-  "versionCode": 5,
-  "versionName": "1.2.1",
+  "versionCode": 6,
+  "versionName": "1.2.2",
   "mandatory": false,
   "apkUrl": "https://cdn.jsdelivr.net/gh/LeoLuoCV/lilt-releases@main/Lilt.apk",
-  "sha256": "90f8605c06444366890a4a9891ea0b3d882954254d1a355e0c10edef14d5afc6",
-  "sizeBytes": 7013838,
+  "sha256": "bc032f89b3c4674d213056d6b7fa036a6518e134a17f438bb5adece4b6a93caf",
+  "sizeBytes": 7176056,
   "changelog": [
-    "新增 4 个新一代多语言音色（Emma M / Andrew M / Ava M / Brian M），默认更自然、接近日常对话",
-    "声音设置支持逐个音色“试听”，可直接比较不同音色",
-    "连续朗读改为按段连贯合成：句间语调自然衔接，句高亮按语音边界精确推进",
-    "合成语气略微放缓；单句精听、点词、跟读与逐句/系统语音回退全部保留"
+    "打开就是今日推荐，顶部新增生词查词栏",
+    "查词完成自动朗读一遍；先看牛津英文释义，点一下再展开中文",
+    "新增 164 组考研形近词辨析（412 词），所有形近词都在考研大纲范围内",
+    "点形近词可继续查；牛津取不到时自动给出明确标注的备用英文释义",
+    "冷启动固定回今日推荐；文章、进度、生词本与设置全部保留"
   ],
   "publishedAt": "2026-12-24"
 }
