@@ -1,15 +1,15 @@
 {
-  "versionCode": 4,
-  "versionName": "1.2.0",
+  "versionCode": 5,
+  "versionName": "1.2.1",
   "mandatory": false,
   "apkUrl": "https://cdn.jsdelivr.net/gh/LeoLuoCV/lilt-releases@main/Lilt.apk",
-  "sha256": "da7b8d0edecebf9b8c08df9bf27a4902d2218f1cc79d4cc736d15233e6b0ed2c",
-  "sizeBytes": 7010874,
+  "sha256": "90f8605c06444366890a4a9891ea0b3d882954254d1a355e0c10edef14d5afc6",
+  "sizeBytes": 7013838,
   "changelog": [
-    "新增「推荐」主页：科技 / 生活 / 美食 / 旅行 / 心理 / 自然 / 名著 7 个兴趣方向",
-    "新增 168 篇紧跟时事的原创分级短文（2026 年 11–12 月，标注日期与来源），4 档难度",
-    "新增「名著」方向：公版文学分级改写与节选，每篇标注出处",
-    "每天可选 5 / 7 / 10 篇，自动按日期换新；点开即加入书架，支持朗读、点词与跟读"
+    "新增 4 个新一代多语言音色（Emma M / Andrew M / Ava M / Brian M），默认更自然、接近日常对话",
+    "声音设置支持逐个音色“试听”，可直接比较不同音色",
+    "连续朗读改为按段连贯合成：句间语调自然衔接，句高亮按语音边界精确推进",
+    "合成语气略微放缓；单句精听、点词、跟读与逐句/系统语音回退全部保留"
   ],
-  "publishedAt": "2026-12-23"
+  "publishedAt": "2026-12-24"
 }
